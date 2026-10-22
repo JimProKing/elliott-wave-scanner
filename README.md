@@ -2,6 +2,10 @@
 
 **바로 보기 → [https://elliott-focused-viewer-production.up.railway.app/](https://elliott-focused-viewer-production.up.railway.app/)**
 
+| 분류 | 상태 | 스택 | 바로 보기 |
+| --- | --- | --- | --- |
+| 핀테크 · 도구 | 운영 중 | Python · GitHub Actions · Railway | [Live](https://elliott-focused-viewer-production.up.railway.app/) |
+
 바이낸스 USDT 거래량 상위 코인에서 엘리어트 파동 impulse(Wave 3 후보)를 찾아주는 스캐너입니다.  
 4시간마다 자동 분석되고, 위 링크에서 최신 결과를 확인할 수 있습니다.
 
@@ -48,3 +52,10 @@ python app.py
 - 투자 조언이 아닌 참고용 도구입니다
 
 문의 · [Issues](https://github.com/JimProKing/elliott-wave-scanner/issues) · 카카오톡 caramel112 · caramel2516@naver.com
+
+---
+
+**관련 저장소** · [xrp-dashboard](https://github.com/JimProKing/xrp-dashboard) · [longshort-han-nune](https://github.com/JimProKing/longshort-han-nune) · [xrpl_examples](https://github.com/JimProKing/xrpl_examples) · [elliott-wave-stock-recommender](https://github.com/JimProKing/elliott-wave-stock-recommender)
+
+<sub>[JimProKing](https://github.com/JimProKing) · 이영찬 — 전체 저장소는 프로필의 프로젝트 지도에서 분야별로 볼 수 있습니다.</sub>
+<!-- jpk-footer -->
