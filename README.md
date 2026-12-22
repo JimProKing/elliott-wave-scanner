@@ -1,10 +1,10 @@
 # Elliott Wave Scanner
 
-**바로 보기 → [https://elliott-focused-viewer-production.up.railway.app/](https://elliott-focused-viewer-production.up.railway.app/)**
+**바로 보기 → [https://jimproking.github.io/elliott-wave-scanner/](https://jimproking.github.io/elliott-wave-scanner/)**
 
 | 분류 | 상태 | 스택 | 바로 보기 |
 | --- | --- | --- | --- |
-| 핀테크 · 도구 | 운영 중 | Python · GitHub Actions · Railway | [Live](https://elliott-focused-viewer-production.up.railway.app/) |
+| 핀테크 · 도구 | 운영 중 | Python · GitHub Actions · GitHub Pages | [Live](https://jimproking.github.io/elliott-wave-scanner/) |
 
 바이낸스 USDT 거래량 상위 코인에서 엘리어트 파동 impulse(Wave 3 후보)를 찾아주는 스캐너입니다.  
 4시간마다 자동 분석되고, 위 링크에서 최신 결과를 확인할 수 있습니다.
@@ -30,10 +30,10 @@ python app.py
 
 | 폴더 | 역할 |
 |------|------|
-| `focused_viewer/` | 웹 뷰어 (Railway / Render 배포) |
+| `focused_viewer/` | 웹 뷰어 (로컬 실행 / Render 배포) |
 | `elliott_wave_scanner.py` | 100종목 풀 스캔 |
 | `results/` | 풀 스캔 결과 |
-| `web/` | GitHub Pages용 간단 뷰어 |
+| `web/` | GitHub Pages 뷰어 (GitHub Actions로 배포) |
 
 배포 가이드: [`focused_viewer/DEPLOY.md`](focused_viewer/DEPLOY.md)
 
@@ -42,7 +42,7 @@ python app.py
 1. Fork 후 clone
 2. Actions 권한: Settings → Actions → **Read and write permissions**
 3. **Focused Coin Scan** 워크플로우 수동 실행
-4. Railway 또는 Render에 `focused_viewer` 배포
+4. Render 등 Python 호스팅에 `focused_viewer` 배포 (선택)
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/JimProKing/elliott-wave-scanner)
 
